@@ -10,7 +10,7 @@ import java.util.List;
 
 @AllArgsConstructor
 @RestController
-@RequestMapping("/departments")
+@RequestMapping("/home/departments")
 public class DepartmentController {
 
     private DepartmentService departmentService;

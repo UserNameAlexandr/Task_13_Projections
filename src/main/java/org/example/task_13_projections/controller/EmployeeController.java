@@ -14,7 +14,7 @@ import java.util.List;
 
 @AllArgsConstructor
 @RestController
-@RequestMapping("/employees")
+@RequestMapping("/home/employees")
 public class EmployeeController {
 
     private EmployeeService employeeService;
